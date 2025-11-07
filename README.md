@@ -82,7 +82,7 @@ Go to http://localhost:3000 in your browser.
 Access Acme Corp:
 Click the "Acme Corp" link or go to http://localhost:3000/#/t/acme.
 
-Email: sanskarsinhanew@gmail.com
+Email: anikasharma20389@gmail.com
 
 Password: password123
 
